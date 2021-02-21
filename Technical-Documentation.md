@@ -3,7 +3,7 @@
 This documentation describes the technical structure and interconnections of the developed SightScan product, along with the involved technology stack SightScan incorporates.
 
 These are the main technical components involved in our product:
-![alt text](docs/technical/technical_overview.png)
+![technical overview](https://github.com/fabian-0520/amos-pj-ws20-21-computer-vision-for-sights/blob/main/docs/technical/technical_overview.png)
 
 _Technical components - overview_
 
@@ -14,7 +14,7 @@ implemented approach is rather natural here, which will become clearer
 soon. For now, let's restrict the view by looking at the following four
 key components:
 
-![alt text](docs/technical/image_crawling_pipeline.png)
+![image crawling pipeline](https://github.com/fabian-0520/amos-pj-ws20-21-computer-vision-for-sights/blob/main/docs/technical/image_crawling_pipeline.png)
 
 _Technical components: Part I_
 
@@ -40,7 +40,7 @@ Moving on, three more advanced components have been implemented, as can be seen 
 
 **Model Training Pipeline**
 
-![alt text](docs/technical/model_training_pipeline.png)
+![training pipeline](https://github.com/fabian-0520/amos-pj-ws20-21-computer-vision-for-sights/blob/main/docs/technical/model_training_pipeline.png)
 
 _Technical components: Part II_
 
