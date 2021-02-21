@@ -1,5 +1,3 @@
-# User Documentation             
-                                        
 ### Introduction
 
 SightScan is a personal digital sightseeing guide for any city. The application provides information about the name and location of all sights surrounding the user. The sights can either be detected on an image – manually added to the application by the user – or on a live camera feed of the user’s environment captured by a currently connected webcam.
